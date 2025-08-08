@@ -1,0 +1,18 @@
+{"time":"2024-10-10T23:10:32.966829353+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T23:10:32.966842003+05:30","level":"INFO","msg":"created symlink","path":"/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_231032-rz7z61ev/logs/debug-core.log"}
+{"time":"2024-10-10T23:10:32.983594442+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T23:10:32.987540791+05:30","level":"INFO","msg":"created new stream","id":"rz7z61ev"}
+{"time":"2024-10-10T23:10:32.987567066+05:30","level":"INFO","msg":"stream: started","id":"rz7z61ev"}
+{"time":"2024-10-10T23:10:32.98759377+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"rz7z61ev"}}
+{"time":"2024-10-10T23:10:32.987604195+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"rz7z61ev"}}
+{"time":"2024-10-10T23:10:32.987602757+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"rz7z61ev"}}
+{"time":"2024-10-10T23:10:33.492429468+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T23:10:33.493254128+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T23:10:35.09109783+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T23:10:35.091131476+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T23:10:36.360822604+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T23:10:37.987796339+05:30","level":"INFO","msg":"stream: closing","id":"rz7z61ev"}
+{"time":"2024-10-10T23:10:37.987816567+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"rz7z61ev"}}
+{"time":"2024-10-10T23:10:37.987849698+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"rz7z61ev"}}
+{"time":"2024-10-10T23:10:37.987893726+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"rz7z61ev"}}
+{"time":"2024-10-10T23:10:37.987925085+05:30","level":"INFO","msg":"stream: closed","id":"rz7z61ev"}

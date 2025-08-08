@@ -1,0 +1,13 @@
+{"time":"2024-10-10T22:08:41.138471248+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T22:08:41.138483473+05:30","level":"INFO","msg":"created symlink","path":"/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_220841-vcm4zt09/logs/debug-core.log"}
+{"time":"2024-10-10T22:08:41.152970953+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T22:08:41.155702747+05:30","level":"INFO","msg":"created new stream","id":"vcm4zt09"}
+{"time":"2024-10-10T22:08:41.155719487+05:30","level":"INFO","msg":"stream: started","id":"vcm4zt09"}
+{"time":"2024-10-10T22:08:41.155728512+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"vcm4zt09"}}
+{"time":"2024-10-10T22:08:41.155740176+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"vcm4zt09"}}
+{"time":"2024-10-10T22:08:41.155735452+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"vcm4zt09"}}
+{"time":"2024-10-10T22:08:41.77332589+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T22:08:41.773821425+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T22:09:25.743417651+05:30","level":"INFO","msg":"stream: closing","id":"vcm4zt09"}
+{"time":"2024-10-10T22:09:25.743464792+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T22:09:25.743496848+05:30","level":"INFO","msg":"Stopped system monitor"}

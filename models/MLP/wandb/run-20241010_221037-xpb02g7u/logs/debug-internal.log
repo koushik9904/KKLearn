@@ -1,0 +1,19 @@
+{"time":"2024-10-10T22:10:37.420740144+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T22:10:37.420761612+05:30","level":"INFO","msg":"created symlink","path":"/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_221037-xpb02g7u/logs/debug-core.log"}
+{"time":"2024-10-10T22:10:37.503957214+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T22:10:37.509801605+05:30","level":"INFO","msg":"created new stream","id":"xpb02g7u"}
+{"time":"2024-10-10T22:10:37.50984433+05:30","level":"INFO","msg":"stream: started","id":"xpb02g7u"}
+{"time":"2024-10-10T22:10:37.509898037+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"xpb02g7u"}}
+{"time":"2024-10-10T22:10:37.510001571+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"xpb02g7u"}}
+{"time":"2024-10-10T22:10:37.510183861+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"xpb02g7u"}}
+{"time":"2024-10-10T22:10:38.043549749+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T22:10:38.044143938+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T22:10:39.147821262+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T22:10:39.147861437+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T22:10:43.075190877+05:30","level":"ERROR","msg":"open /home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_221037-xpb02g7u/files/requirements.txt: no such file or directory","task":"DefaultUploadTask{FileKind: 1, Path: /home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_221037-xpb02g7u/files/requirements.txt, Name: requirements.txt, Url: https://storage.googleapis.com/wandb-production.appspot.com/krish9904-iiit-hyderabad/mlp-hyperparameter-tuning/xpb02g7u/requirements.txt?Expires=1728664842&GoogleAccessId=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com&Signature=kk9rTxXnJidapTk58DprXmcmQLHcqXAv8T9ZqD5%2FQCEmkK5wpTi3wmOOgmqKYwVJf3yrfz2PV%2BMr93E6dzlFJQn8eHfF6TYSHs0C1iA%2FHm3jV0FAUh1VBtYf%2BP3ewf%2BlF4lpN4jUeSJ1Qd99Pw8w0uy%2FGEc7bwPkWZ6cIGVaSVuk97Jz2U5td69MDAFfAJwrZf%2F94hgI6OP1EHZfTLuJAnsyyP%2B267Iq2ii5TUcNT%2BIDMTPR3KFmaMtAscR8kvEtFhG01xs9XvTdm3Y5%2BMLVs0jR8cxfs3xiC86ZFDdsHs%2Fw9KtvjdVqNUaLSBQRhChLTn%2B5azifHGt3yjn7lSvRRg%3D%3D, Size: 0}"}
+{"time":"2024-10-10T22:10:43.075546767+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T22:10:44.643496305+05:30","level":"INFO","msg":"stream: closing","id":"xpb02g7u"}
+{"time":"2024-10-10T22:10:44.643509021+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"xpb02g7u"}}
+{"time":"2024-10-10T22:10:44.643529035+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"xpb02g7u"}}
+{"time":"2024-10-10T22:10:44.64354771+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"xpb02g7u"}}
+{"time":"2024-10-10T22:10:44.643575233+05:30","level":"INFO","msg":"stream: closed","id":"xpb02g7u"}

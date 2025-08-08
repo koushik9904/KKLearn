@@ -1,0 +1,10 @@
+{
+    "lr": 0.001,
+    "hidden_layers": [
+        7
+    ],
+    "optimizer": "sgd",
+    "activation_function": "sigmoid",
+    "batch_size": 16,
+    "val_accuracy": 0.01
+}

@@ -1,0 +1,18 @@
+{"time":"2024-10-10T22:59:59.306934223+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T22:59:59.30695561+05:30","level":"INFO","msg":"created symlink","path":"/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_225959-uw2grfi5/logs/debug-core.log"}
+{"time":"2024-10-10T22:59:59.320284933+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T22:59:59.333216753+05:30","level":"INFO","msg":"created new stream","id":"uw2grfi5"}
+{"time":"2024-10-10T22:59:59.333262259+05:30","level":"INFO","msg":"stream: started","id":"uw2grfi5"}
+{"time":"2024-10-10T22:59:59.333292918+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"uw2grfi5"}}
+{"time":"2024-10-10T22:59:59.333384795+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"uw2grfi5"}}
+{"time":"2024-10-10T22:59:59.3332976+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"uw2grfi5"}}
+{"time":"2024-10-10T22:59:59.788007139+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T22:59:59.788840034+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T23:00:00.901300335+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T23:00:00.901343799+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T23:00:02.803273113+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T23:00:04.3778626+05:30","level":"INFO","msg":"stream: closing","id":"uw2grfi5"}
+{"time":"2024-10-10T23:00:04.37790562+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"uw2grfi5"}}
+{"time":"2024-10-10T23:00:04.377925577+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"uw2grfi5"}}
+{"time":"2024-10-10T23:00:04.37792196+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"uw2grfi5"}}
+{"time":"2024-10-10T23:00:04.37796865+05:30","level":"INFO","msg":"stream: closed","id":"uw2grfi5"}

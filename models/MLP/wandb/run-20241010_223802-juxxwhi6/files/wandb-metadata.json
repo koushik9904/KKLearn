@@ -1,0 +1,32 @@
+{
+  "os":  "Linux-6.8.0-45-generic-x86_64-with-glibc2.35",
+  "python":  "3.10.12",
+  "startedAt":  "2024-10-10T17:08:02.520622Z",
+  "program":  "/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/MLP.py",
+  "codePath":  "models/MLP/MLP.py",
+  "git":  {
+    "remote":  "https://github.com/smai-monsoon-24/smai-m24-assignments-koushik9904.git",
+    "commit":  "d56d0bc20b6b660b87a5d736f20fccaa1e11fdd8"
+  },
+  "email":  "mkrishnakoushik99@gmail.com",
+  "root":  "/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP",
+  "host":  "kk-latitude-5420",
+  "username":  "krishna",
+  "executable":  "/usr/bin/python3",
+  "codePathLocal":  "MLP.py",
+  "cpu_count":  4,
+  "cpu_count_logical":  8,
+  "disk":  {
+    "/":  {
+      "total":  "153681051648",
+      "used":  "139941855232"
+    }
+  },
+  "memory":  {
+    "total":  "33008852992"
+  },
+  "cpu":  {
+    "count":  4,
+    "countLogical":  8
+  }
+}

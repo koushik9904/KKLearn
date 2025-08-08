@@ -1,0 +1,15 @@
+wandb_version: 1
+
+activation_function:
+  value: tanh
+epochs:
+  value: 100
+hidden_layers:
+  value:
+  - 64
+  - 32
+  - 16
+lr:
+  value: 0.001
+optimizer:
+  value: mini-batch

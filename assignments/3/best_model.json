@@ -1,0 +1,12 @@
+{
+    "lr": 0.01,
+    "hidden_layers": [
+        20,
+        15,
+        30
+    ],
+    "optimizer": "mini-batch",
+    "activation_function": "sigmoid",
+    "batch_size": 16,
+    "val_accuracy": 0.65789
+}

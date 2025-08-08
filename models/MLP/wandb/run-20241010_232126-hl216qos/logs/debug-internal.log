@@ -1,0 +1,18 @@
+{"time":"2024-10-10T23:21:26.622673825+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T23:21:26.622704137+05:30","level":"INFO","msg":"created symlink","path":"/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_232126-hl216qos/logs/debug-core.log"}
+{"time":"2024-10-10T23:21:26.644788795+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T23:21:26.651007281+05:30","level":"INFO","msg":"created new stream","id":"hl216qos"}
+{"time":"2024-10-10T23:21:26.651048213+05:30","level":"INFO","msg":"stream: started","id":"hl216qos"}
+{"time":"2024-10-10T23:21:26.651083917+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"hl216qos"}}
+{"time":"2024-10-10T23:21:26.651067673+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"hl216qos"}}
+{"time":"2024-10-10T23:21:26.651130396+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"hl216qos"}}
+{"time":"2024-10-10T23:21:27.11310094+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T23:21:27.114038938+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T23:21:33.305808229+05:30","level":"INFO","msg":"stream: closing","id":"hl216qos"}
+{"time":"2024-10-10T23:21:33.305847361+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T23:21:33.305965738+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T23:21:34.800619654+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T23:21:35.259485456+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"hl216qos"}}
+{"time":"2024-10-10T23:21:35.259530765+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"hl216qos"}}
+{"time":"2024-10-10T23:21:35.259562786+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"hl216qos"}}
+{"time":"2024-10-10T23:21:35.259589014+05:30","level":"INFO","msg":"stream: closed","id":"hl216qos"}

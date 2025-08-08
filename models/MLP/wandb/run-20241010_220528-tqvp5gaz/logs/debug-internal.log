@@ -1,0 +1,18 @@
+{"time":"2024-10-10T22:05:28.068207293+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T22:05:28.068224578+05:30","level":"INFO","msg":"created symlink","path":"/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_220528-tqvp5gaz/logs/debug-core.log"}
+{"time":"2024-10-10T22:05:28.086017319+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T22:05:28.092960035+05:30","level":"INFO","msg":"created new stream","id":"tqvp5gaz"}
+{"time":"2024-10-10T22:05:28.093005619+05:30","level":"INFO","msg":"stream: started","id":"tqvp5gaz"}
+{"time":"2024-10-10T22:05:28.093036538+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"tqvp5gaz"}}
+{"time":"2024-10-10T22:05:28.093042314+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"tqvp5gaz"}}
+{"time":"2024-10-10T22:05:28.093085977+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"tqvp5gaz"}}
+{"time":"2024-10-10T22:05:28.540297721+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T22:05:28.541339545+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T22:07:52.3110095+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T22:07:52.311052543+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T22:07:54.846919332+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T22:07:57.71307247+05:30","level":"INFO","msg":"stream: closing","id":"tqvp5gaz"}
+{"time":"2024-10-10T22:07:57.713085498+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"tqvp5gaz"}}
+{"time":"2024-10-10T22:07:57.713103698+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"tqvp5gaz"}}
+{"time":"2024-10-10T22:07:57.713135483+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"tqvp5gaz"}}
+{"time":"2024-10-10T22:07:57.713162664+05:30","level":"INFO","msg":"stream: closed","id":"tqvp5gaz"}

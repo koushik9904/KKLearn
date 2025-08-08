@@ -1,0 +1,33 @@
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_setup.py:_flush():79] Configure stats pid to 295596
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_setup.py:_flush():79] Loading settings from /home/krishna/.config/wandb/settings
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_setup.py:_flush():79] Loading settings from /home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/settings
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp-hyperparameter-tuning', 'entity': 'krish9904-iiit-hyderabad', 'root_dir': '/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP', 'run_id': 'fh8z5tcx', 'sweep_param_path': '/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/sweep-024c4ku4/config-fh8z5tcx.yaml', 'sweep_id': '024c4ku4'}
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'models/MLP/MLP.py', 'program_abspath': '/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/MLP.py', 'program': '/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/MLP.py'}
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_init.py:_log_setup():532] Logging user logs to /home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_221131-fh8z5tcx/logs/debug.log
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_init.py:_log_setup():533] Logging internal logs to /home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_221131-fh8z5tcx/logs/debug-internal.log
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_init.py:init():617] calling init triggers
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'epochs': 100, 'hidden_layers': [16, 8], 'lr': 0.01, 'optimizer': 'batch'}
+config: {}
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_init.py:init():667] starting backend
+2024-10-10 22:11:31,426 INFO    Thread-15 (_run_job):295596 [wandb_init.py:init():671] sending inform_init request
+2024-10-10 22:11:31,429 INFO    Thread-15 (_run_job):295596 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-10 22:11:31,429 INFO    Thread-15 (_run_job):295596 [wandb_init.py:init():684] backend started and connected
+2024-10-10 22:11:31,435 INFO    Thread-15 (_run_job):295596 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_function': 'sigmoid', 'epochs': 100, 'hidden_layers': [16, 8], 'lr': 0.01, 'optimizer': 'batch'}
+2024-10-10 22:11:31,435 INFO    Thread-15 (_run_job):295596 [wandb_init.py:init():779] updated telemetry
+2024-10-10 22:11:31,438 INFO    Thread-15 (_run_job):295596 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-10 22:11:31,946 INFO    Thread-15 (_run_job):295596 [wandb_init.py:init():863] starting run threads in backend
+2024-10-10 22:11:32,097 INFO    Thread-15 (_run_job):295596 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-10 22:11:32,098 INFO    Thread-15 (_run_job):295596 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-10 22:11:32,098 INFO    Thread-15 (_run_job):295596 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-10 22:11:32,098 INFO    Thread-15 (_run_job):295596 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-10 22:11:32,098 INFO    Thread-15 (_run_job):295596 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-10 22:11:32,255 INFO    Thread-15 (_run_job):295596 [wandb_run.py:_finish():2164] finishing run krish9904-iiit-hyderabad/mlp-hyperparameter-tuning/fh8z5tcx
+2024-10-10 22:11:32,255 INFO    Thread-15 (_run_job):295596 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 0
+2024-10-10 22:11:32,255 INFO    Thread-15 (_run_job):295596 [wandb_run.py:_restore():2410] restore
+2024-10-10 22:11:32,256 INFO    Thread-15 (_run_job):295596 [wandb_run.py:_restore():2416] restore done
+2024-10-10 22:11:35,929 INFO    Thread-15 (_run_job):295596 [wandb_run.py:_footer_history_summary_info():4049] rendering history
+2024-10-10 22:11:35,930 INFO    Thread-15 (_run_job):295596 [wandb_run.py:_footer_history_summary_info():4081] rendering summary
+2024-10-10 22:11:35,933 INFO    Thread-15 (_run_job):295596 [wandb_run.py:_footer_sync_info():4008] logging synced files

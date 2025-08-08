@@ -1,0 +1,18 @@
+{"time":"2024-10-10T23:05:28.380132327+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T23:05:28.380155129+05:30","level":"INFO","msg":"created symlink","path":"/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_230528-uupkgl1s/logs/debug-core.log"}
+{"time":"2024-10-10T23:05:28.39914801+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T23:05:28.404855105+05:30","level":"INFO","msg":"created new stream","id":"uupkgl1s"}
+{"time":"2024-10-10T23:05:28.404888908+05:30","level":"INFO","msg":"stream: started","id":"uupkgl1s"}
+{"time":"2024-10-10T23:05:28.404897466+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"uupkgl1s"}}
+{"time":"2024-10-10T23:05:28.40492009+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"uupkgl1s"}}
+{"time":"2024-10-10T23:05:28.404913746+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"uupkgl1s"}}
+{"time":"2024-10-10T23:05:28.892520082+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T23:05:28.893298287+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T23:05:30.150079517+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T23:05:30.150143744+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T23:05:32.094247826+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T23:05:33.707972212+05:30","level":"INFO","msg":"stream: closing","id":"uupkgl1s"}
+{"time":"2024-10-10T23:05:33.707988149+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"uupkgl1s"}}
+{"time":"2024-10-10T23:05:33.708005921+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"uupkgl1s"}}
+{"time":"2024-10-10T23:05:33.708059091+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"uupkgl1s"}}
+{"time":"2024-10-10T23:05:33.708068847+05:30","level":"INFO","msg":"stream: closed","id":"uupkgl1s"}

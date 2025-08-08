@@ -1,0 +1,18 @@
+{"time":"2024-10-10T22:11:37.716194738+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T22:11:37.716206434+05:30","level":"INFO","msg":"created symlink","path":"/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_221137-lzuklgoj/logs/debug-core.log"}
+{"time":"2024-10-10T22:11:37.739001017+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T22:11:37.741537237+05:30","level":"INFO","msg":"created new stream","id":"lzuklgoj"}
+{"time":"2024-10-10T22:11:37.741559509+05:30","level":"INFO","msg":"stream: started","id":"lzuklgoj"}
+{"time":"2024-10-10T22:11:37.741568526+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"lzuklgoj"}}
+{"time":"2024-10-10T22:11:37.741564665+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"lzuklgoj"}}
+{"time":"2024-10-10T22:11:37.741582387+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"lzuklgoj"}}
+{"time":"2024-10-10T22:11:38.239494611+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T22:11:38.240340011+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T22:11:39.830155821+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T22:11:39.830226965+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T22:11:42.091183293+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T22:11:43.672562332+05:30","level":"INFO","msg":"stream: closing","id":"lzuklgoj"}
+{"time":"2024-10-10T22:11:43.672582633+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"lzuklgoj"}}
+{"time":"2024-10-10T22:11:43.672597374+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"lzuklgoj"}}
+{"time":"2024-10-10T22:11:43.672649456+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"lzuklgoj"}}
+{"time":"2024-10-10T22:11:43.672678036+05:30","level":"INFO","msg":"stream: closed","id":"lzuklgoj"}

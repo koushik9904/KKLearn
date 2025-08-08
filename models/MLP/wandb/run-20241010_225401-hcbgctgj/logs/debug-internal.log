@@ -1,0 +1,18 @@
+{"time":"2024-10-10T22:54:01.222240963+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T22:54:01.222253546+05:30","level":"INFO","msg":"created symlink","path":"/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_225401-hcbgctgj/logs/debug-core.log"}
+{"time":"2024-10-10T22:54:01.256045197+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T22:54:01.261372176+05:30","level":"INFO","msg":"created new stream","id":"hcbgctgj"}
+{"time":"2024-10-10T22:54:01.261430969+05:30","level":"INFO","msg":"stream: started","id":"hcbgctgj"}
+{"time":"2024-10-10T22:54:01.261432776+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"hcbgctgj"}}
+{"time":"2024-10-10T22:54:01.261451004+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"hcbgctgj"}}
+{"time":"2024-10-10T22:54:01.261458391+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"hcbgctgj"}}
+{"time":"2024-10-10T22:54:01.656423924+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T22:54:01.656939782+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T22:54:02.880590978+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T22:54:02.880639266+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T22:54:04.432143967+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T22:54:05.991823034+05:30","level":"INFO","msg":"stream: closing","id":"hcbgctgj"}
+{"time":"2024-10-10T22:54:05.99183728+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"hcbgctgj"}}
+{"time":"2024-10-10T22:54:05.991862207+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"hcbgctgj"}}
+{"time":"2024-10-10T22:54:05.991914957+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"hcbgctgj"}}
+{"time":"2024-10-10T22:54:05.991924439+05:30","level":"INFO","msg":"stream: closed","id":"hcbgctgj"}

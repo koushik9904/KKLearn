@@ -1,0 +1,18 @@
+{"time":"2024-10-10T22:09:47.213616297+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T22:09:47.213627708+05:30","level":"INFO","msg":"created symlink","path":"/home/krishna/Downloads/3-1/SMAI/assignments/smai-m24-assignments-koushik9904/models/MLP/wandb/run-20241010_220947-sejivpnq/logs/debug-core.log"}
+{"time":"2024-10-10T22:09:47.241134835+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T22:09:47.2446078+05:30","level":"INFO","msg":"created new stream","id":"sejivpnq"}
+{"time":"2024-10-10T22:09:47.244627605+05:30","level":"INFO","msg":"stream: started","id":"sejivpnq"}
+{"time":"2024-10-10T22:09:47.244641043+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"sejivpnq"}}
+{"time":"2024-10-10T22:09:47.244635709+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"sejivpnq"}}
+{"time":"2024-10-10T22:09:47.244651449+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"sejivpnq"}}
+{"time":"2024-10-10T22:09:47.946002087+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T22:09:47.947091888+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T22:10:16.818342407+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T22:10:16.818401993+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T22:10:18.392004796+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T22:10:19.868577241+05:30","level":"INFO","msg":"stream: closing","id":"sejivpnq"}
+{"time":"2024-10-10T22:10:19.868592696+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"sejivpnq"}}
+{"time":"2024-10-10T22:10:19.868611984+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"sejivpnq"}}
+{"time":"2024-10-10T22:10:19.868632475+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"sejivpnq"}}
+{"time":"2024-10-10T22:10:19.868668977+05:30","level":"INFO","msg":"stream: closed","id":"sejivpnq"}

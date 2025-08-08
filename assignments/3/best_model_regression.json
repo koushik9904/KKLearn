@@ -1,0 +1,12 @@
+{
+    "lr": 0.001,
+    "hidden_layers": [
+        20,
+        15,
+        30
+    ],
+    "optimizer": "sgd",
+    "activation_function": "sigmoid",
+    "batch_size": 16,
+    "val_mse": 0.03192152485291071
+}
